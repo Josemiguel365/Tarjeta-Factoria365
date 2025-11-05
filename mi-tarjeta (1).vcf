@@ -1,0 +1,12 @@
+BEGIN:VCARD
+VERSION:4.0
+FN:José Miguel Ortín
+N:Ortín;José Miguel;;;
+ORG:FactorIA365 | DOBOT
+TITLE:Desarrollo de negocio
+TEL;TYPE=cell,voice;VALUE=uri:tel:+34 629 393580
+EMAIL:josemiguel.ortin@factoria365.com
+URL:https://www.factoria365.com
+URL:https://www.dobot-robots.com
+NOTE:LinkedIn: https://www.linkedin.com/company/factoria-365
+END:VCARD
